@@ -1,3 +1,5 @@
+
+***
 ## Persona 1: John Local Shop Owner 
 
 ### Context and Role
@@ -118,7 +120,7 @@
 - Doesn't need detailed scientific classification of the disease
 - Not responsible for distribution or wider outbreak tracking
 
-## Persona X: Dr Charles
+## Persona 4: Dr Charles
 
 ### Context and Role
 
