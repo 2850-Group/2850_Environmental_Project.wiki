@@ -1,5 +1,3 @@
-# Stakeholder Map
-
 Key stakeholders for the Agricultural Monitoring & Detection System, how they are affected by the environmental challenge, and their relationship to the system.
 
 The environmental challenge: pest and disease outbreaks cause major crop yield losses for small-scale farmers. Early detection is important to preventing spread across fields and supply chains. Existing tools are unaffordable or too technical for everyday users.
