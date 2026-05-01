@@ -1,5 +1,5 @@
 # [App Name]
-### [Description]
+### Agricultural monitoring & early detection system
 COMP2850 - Group 1 Project
 
 ## Problem:
