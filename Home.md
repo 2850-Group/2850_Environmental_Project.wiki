@@ -132,9 +132,9 @@ All documentation lives in the `/Documentation` folder of the repository.
  
 | Name | Role(s) |
 |-|-|
-| Sara | Stakeholder Representative, UI Designer |
-| Ashwin | UI Designer, Product Owner |
-| Holly | Project Manager, UI Designer |
-| Liam | Data Analyst, UI Designer |
-| Isobel | Data Analyst, Product Owner |
+| Sara Alnajjar | Stakeholder Representative, UI Designer |
+| Ashwin Smith | UI Designer, Product Owner |
+| Holly Duncan | Project Manager, UI Designer |
+| Liam Hallinan | Data Analyst, UI Designer |
+| Isobel Martin | Data Analyst, Product Owner |
 | **Dr Julian Brookes** | Academic Product Owner |
