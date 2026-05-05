@@ -1,27 +1,140 @@
-# [App Name]
-> Agricultural monitoring & early detection system
-COMP2850 - Group 1 Project
+# Environmental Monitoring Dashboard
+> COMP2850 Group Project - University of Leeds - COIL Group 1
 
-## Problem:
-- Pest and disease outbreaks cause major yield losses for small-scale farmers. By the time a problem is visible, it has often already spread. Existing precision agriculture tools are unaffordable and too technical for everyday users.
+A mobile application that displays live crop sensor data to help farmers and agricultural workers detect pest and disease risks early, and monitor environmental conditions in the field. Built as part of an international COIL collaboration with the University of Fort Hare, South Africa.
 
-## Key Features:
-1. **Live Sensor Data:** Temperature, humidity, leaf wetness, light, vibration and pest trap counts, updated in real time per field site.
-2. **Trend Graphs:** Tap any data card to see historical trends with a rolling average, so users see direction, not just current readings.
-3. **Plant Scanner:** Camera-guided scan for on-the-spot plant diagnosis with a plain-language result and recommended next action.
+## Table of Contents
+- [Project Overview](#project-overview)
+- [Tech Stack](#tech-stack)
+- [Running the App Locally](#running-the-app-locally)
+- [Documentation](#documentation)
+- [Repository Structure](#repository-structure)
+- [Team](#team)
 
 
-### Value to users:
-* Mobile-first for field conditions: large tap targets, minimal text, works on a smartphone while inspecting crops
-* Covers the whole supply chain: farmers, shop owners, distribution managers and researchers
-* Handles patchy LoRaWAN connectivity gracefully: designed for rural field environments
-* Affordable open alternative to expensive commercial precision agriculture platforms
+## Project Overview
 
-### How it works:
-* Mobile-first for field conditions: large tap targets, minimal text, works on a smartphone while inspecting crops
-* Covers the whole supply chain: farmers, shop owners, distribution managers and researchers
-* Handles patchy LoRaWAN connectivity gracefully: designed for rural field environments
-* Affordable open alternative to expensive commercial precision agriculture platforms
+The dashboard ingests sensor data from three crop sites: **Maize, Brassica, Orchard** , delivered via LoRaWAN as CSV files. The app processes and visualises six environmental metrics per site:
+| Metric | Unit |
+|-|-|
+| Temperature | °C |
+| Humidity | % |
+| Leaf Wetness | |
+| Light | lux |
+| Vibration | |
+| Pest Count | |
 
-### System Architecture:
-* _LoRaWAN sensors → CSV data layer (Python + pandas) → Logic layer (SQLite) → Kivy mobile app_
+Each reading is classified as `normal`, `warning`, or `critical` based on predefined alert thresholds. The dashboard surfaces these alerts in real time so users can act quickly.
+
+The system is built on a three-layer architecture:
+- **Data layer** - SQLite database populated from CSV sensor feeds
+- **Logic layer** - Python/pandas processing and alert evaluation
+- **Presentation layer** - Kivy/KivyMD mobile UI
+
+## Tech Stack
+ 
+| Layer | Technology |
+|-|-|
+| Language | Python 3.9+ |
+| UI Framework | Kivy, KivyMD |
+| Database | SQLite |
+| Data Processing | pandas |
+| Sensor Protocol | LoRaWAN (CSV input) |
+| Version Control | Git / GitHub |
+
+## Running the App Locally
+
+### Prerequisites
+```
+pip install kivy
+pip install bcrypt
+pip install opencv-python
+pip install kivymd
+```
+
+> [!NOTE]
+> GitHub Codespaces is not supported, Kivy requires a display. Run locally using a virtual environment.
+
+## Documentation
+ 
+All documentation lives in the `/Documentation` folder of the repository.
+ 
+| File | Description |
+|-|-|
+| [`requirements.md`](https://github.com/2850-Group/2850_Environmental_Project/blob/main/Documentation/requirements.md) | Functional and non-functional requirements |
+| [`stakeholder-map.md`](https://github.com/2850-Group/2850_Environmental_Project/blob/main/Documentation/Stakeholders/stakeholder-map.md) | Key stakeholders, influence levels, and user needs |
+| [`Personas Folder`](https://github.com/2850-Group/2850_Environmental_Project/tree/main/Documentation/Stakeholders/Personas) | User personas for the four main user groups |
+| [`User Stories Folder`](https://github.com/2850-Group/2850_Environmental_Project/tree/main/Documentation/Stakeholders/User%20Stories) | User stories across all stakeholder groups |
+
+## Repository Structure
+```
+2850_Environmental_Project/
+├── Code
+│   ├── Database
+│   │   ├── Queries
+│   │   │   ├── __init__.py
+│   │   │   ├── calculate_average_for_x_days.py
+│   │   │   ├── get_row_based_on_date.py
+│   │   │   ├── pest_control.db
+│   │   │   ├── query_tests.py
+│   │   │   ├── sign_in.py
+│   │   │   └── unit_tests.py
+│   │   ├── __init__.py
+│   │   ├── csv_visualiser.py
+│   │   ├── database_test.py
+│   │   ├── initialise_database.py
+│   │   ├── pest_control.db
+│   │   └── pest_monitoring.csv
+│   ├── bridge.py
+│   └── test_bridge.py
+├── Dashboard.py
+├── Documentation
+│   ├── Database Diagrams
+│   │   ├── query-list.md
+│   │   └── version-1.png
+│   ├── Meeting Minutes
+│   │   ├── 04-03-26.md
+│   │   ├── 18-02-26.md
+│   │   ├── 18-03-2026.md
+│   │   ├── 29-04-2026.md
+│   │   └── template.md
+│   ├── Sprint Goals
+│   │   └── sprints.md
+│   ├── Stakeholders
+│   │   ├── Personas
+│   │   │   ├── persona_1_john.md
+│   │   │   ├── persona_2_stephanie.md
+│   │   │   ├── persona_3_emma.md
+│   │   │   ├── persona_4_drcharles.md
+│   │   │   ├── persona_5_ben.md
+│   │   │   ├── persona_6_penelope.md
+│   │   │   └── template_persona.md
+│   │   ├── User Stories
+│   │   │   ├── template_user_stories.md
+│   │   │   ├── user_story_ben.md
+│   │   │   ├── user_story_drcharles.md
+│   │   │   ├── user_story_emma.md
+│   │   │   ├── user_story_john.md
+│   │   │   ├── user_story_penelope.md
+│   │   │   └── user_story_stephanie.md
+│   │   └── stakeholder-map.md
+│   ├── Subroutine Documentation
+│   │   └── Statistics.md
+│   ├── definition-of-done.md
+│   └── requirements.md
+├── README.md
+├── __init__.py
+└── scan.png
+
+```
+
+## Team
+ 
+| Name | Role(s) |
+|-|-|
+| Sara | Stakeholder Representative, UI Designer |
+| Ashwin | UI Designer, Product Owner |
+| Holly | Project Manager, UI Designer |
+| Liam | Data Analyst, UI Designer |
+| Isobel | Data Analyst, Product Owner |
+| **Dr Julian Brookes** | Academic Product Owner |
