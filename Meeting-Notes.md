@@ -3,8 +3,8 @@
 
 ## Date: 18/02/26
 
-### Agenda Items:
-1. Introduce ourselves and get to knoe group members
+## Agenda Items:
+1. Introduce ourselves and get to know group members
 2. Arrange a meeting with our Product owner
 3. Create a GitHub repository and a project board with all memebers as collaborators
 4. Email Amy Brereton for information about when our Workshop will be
@@ -47,7 +47,7 @@
 
 ## Date: 04/03/26
 
-### Agenda Items:
+## Agenda Items:
 1. Writing personas and user stories
 2. Add GitHub rulesets
 3. Establish the next steps after the persona's and user stories have been completed
@@ -85,13 +85,20 @@
 - **Deadline**: 09/03/26
 - **Status**: In progress
 
+## Retrospectives:
+### What Went Well:
+1. We all managed to attend our first week of COIL sessions in-person and those that could not attend joined online.
+2. We have made the decision of what project from the COIL list we would like to do and are already coming up with initial ideas.
+### What Could We Do Better:
+1. Currently, we are struggling with lack of work to do while waiting for the COIL sessions to end so potentially we could start exploring our own options rather than being reliant on the sessions.
+
 **Author**: Isobel Martin
 
 ***
 
 ## Date: 18/03/2026
 
-### Agenda Items:
+## Agenda Items:
 1. Sort out GitHub codespaces
 2. Organise who is doing what coding
 3. Email Amy about moving to Python
@@ -123,13 +130,65 @@
 - **Deadline**: 20/03/2026
 - **Status**: In progress
 
+## Retrospectives:
+### What Went Well:
+1. We have organised group coding sessions so that we can collaborate while coding allowing for more efficient solutions to be created and less merge conflicts.
+2. Our COIL sessions have finished so we have been working on converting the whiteboard draft into plans of action to start development.
+### What Could We Do Better:
+1. We need to produce and/or upload more planning documents as we go so that we have evidence of where our code has come from.
+2. Alongside the code plans we also need to remember to make the test plans so that we can make sure our development is heavily test considered.
+
 **Author**: Ash
+
+***
+
+## Date: 22/03/2026
+
+## Agenda Items:
+1. UX Dashboard & Wireframes
+2. Database diagram
+3. Choosing python libraries 
+4. Test plans
+5. Sprint goals
+
+### Action Item: 1
+- **Description**: Design the database and look at what queries will be needed.
+- **Owner**: Izzy, Ash
+- **Deadline**: 22/03/26
+- **Status**: Complete
+
+### Action Item: 2
+- **Description**: Discuss and explore what is the best python library to use for the mobile app and front-end.
+- **Owner**: Holly
+- **Deadline**: 23/03/26
+- **Status**: In-progress
+
+### Action Item: 3
+- **Description**: Discuss test and code standards that we should all try and use throughout development.
+- **Owner**: Izzy, Ash, Holly, Liam and Sara
+- **Deadline**: 22/03/26
+- **Status**: In-progress
+
+### Action Item: 4
+- **Description**: Add user stories & sprint goals to project board and assing owners.
+- **Owner**: Sara, Izzy, Ash, Holly and Liam
+- **Deadline**: 22/03/26
+- **Status**: Complete
+
+## Retrospectives:
+### What Went Well:
+1. We have continued using group coding sessions which we have unamamously agreed are the most beneficial for everyone and will be continuing them after the break.
+2. Our group communication is working well as people are always willing to help others when requested or they themselves are looking for things to do.
+### What Could We Do Better:
+1. Once we have completed a task or section of code some of us are left not knowing what to do. Potentially we could create a list of tasks that can be picked up.
+
+**Author**: Isobel Martin
 
 ***
 
 ## Date: 29/04/26
 
-### Agenda Items:
+## Agenda Items:
 1. Organise what we have left to do 
 2. Start work on the poster 
 3. Revise WCAG rules
@@ -146,7 +205,7 @@
 
 ### Action Item: 2
 - **Description**: Start planning poster and what we are going to put on it
-- **Owner**: Saraa
+- **Owner**: Sara
 - **Deadline**: 04/05/26
 - **Status**: In Progress
 
@@ -179,5 +238,12 @@
 - **Owner**: Liam
 - **Deadline**: 04/05/26
 - **Status**: In progress
+
+## Retrospectives:
+### What Went Well:
+1. We have worked individually on different things over the break but have kept good communication so that we know where each other are.
+2. Starting to look at the markscheme and fill in sections that we are missing.
+### What Could We Do Better:
+1. Some people now need more help on their different sections so work should start being delegated.
 
 **Author**: Ash
