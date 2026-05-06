@@ -16,7 +16,7 @@
 
 #### Failures
 - Selling crops to the general public that are diseased which will lead to him having to close his shop
-- Not planning for lower stock in poor hearvest seasons
+- Not planning for lower stock in poor harvest seasons
 
 ### Pain Points
 - No experience with agriculture, will not understand current statistics and their affect
