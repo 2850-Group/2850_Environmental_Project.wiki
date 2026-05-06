@@ -6,6 +6,6 @@
 <img width="1019" height="909" alt="image" src="https://github.com/user-attachments/assets/56a3bb88-670f-423a-a421-7cb32b7dfb04" />
 <img width="973" height="943" alt="image" src="https://github.com/user-attachments/assets/9e31eed2-a409-4d50-a97a-dd40f7ce1fe7" />
 
-Note: These screenshots are from the 'WCAG Checklist'
+Note: These screenshots are from the 'WCAG Checklist.docx' in the WCAG section
 
 
