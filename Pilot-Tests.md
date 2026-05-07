@@ -47,6 +47,7 @@ Linked to story: ‘Ben’ User Story 2
 
 ### Task 4
 **Only Done On the Second Pilot**
+
 Scenario: You are a farmer that wishes to scan a crop they have found. (User is already logged in)
 
 Action: Scan
