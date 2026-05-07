@@ -20,7 +20,7 @@ Success Criteria:
 Target Time: 120 seconds 
 Linked to story: ‘John’ User Story 2
  
-## Task 2
+### Task 2
 Scenario: You wish to filter temperature by region over the period between 2022-10-18 and 2022-10-25 at the Brassica site. (User is already logged in)
 
 Action: Filter
@@ -33,7 +33,7 @@ Success Criteria:
 Target Time: 120 seconds 
 Linked to story: ‘Dr Charles’ User Story 1
 
-## Task 3 
+### Task 3 
 Scenario: You are a farmer that wishes to scan a crop they have found. (User is already logged in)
 
 Action: Scan
@@ -46,7 +46,7 @@ Target Time: 60 seconds
 Linked to story: ‘Emma’ User Story 1
 
  
-## Task 4
+### Task 4
 Scenario: You are a coordinator who needs to compare the number of pests in each site all on one graph. (User is already logged in)
 
 Action: Comparison
@@ -59,11 +59,11 @@ Target Time: 60 seconds
 Linked to story: ‘Ben’ User Story 2
 
 
-Consent Script 
+##Consent Script 
 Introduction: “Thank you for participating in our HCI evaluation. This will take about 15 minutes. We are testing our Environmental Dashboard, not you. There are no right or wrong answers.”
 Rights:
-•	 “Your participation is voluntary. You can stop at any time without giving a reason.”
-•	 “Your data will be anonymous. I’ll use a code (like P1) instead of your name.”
-•	 “I may take screenshots and notes. I’ll remove any identifying information.”
-•	 “Do you consent to participate?” [Wait for verbal yes]
+* “Your participation is voluntary. You can stop at any time without giving a reason.”
+* “Your data will be anonymous. I’ll use a code (like P1) instead of your name.”
+* “I may take screenshots and notes. I’ll remove any identifying information.”
+* “Do you consent to participate?” [Wait for verbal yes]
 
