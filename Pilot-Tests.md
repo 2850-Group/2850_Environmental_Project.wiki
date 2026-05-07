@@ -91,6 +91,7 @@ Debrief:
 Debrief:
 * I got lucky and clicked the widget but it was not obvious that was what I had to do
 * I really liked the colour scheme
+* Some of the text was quite small
 
 ### Participant 3
 * Time: 20.32, Confidence: 5
@@ -101,6 +102,7 @@ Debrief:
 * Took me ages to realise I could even view a graph
 * Once I found the graphs they looked really good 
 * The filtering was very cool
+* It would be good if the icons actually displayed
 
 ### Participant 4
 * Time: 17.32, Confidence: 5
@@ -118,3 +120,6 @@ Debrief:
 ## Reflection/Initial Thoughts
 
 The main issue that we can see is the fact that it is not clear and obvious as to how to view the graphs. Task 3 had a much shorter mean time than task 2 even though they both involve looking at the graphs. This will be to do with the fact that the users now know how to view the graphs and so this shows us that the app is easy to use, we just need to make the graphs more obvious. Apart from this, everything else was fine. We will now do a first run through of the WCAG checklist and then make all the changes to the UI we need to do. The second run of pilot tests will have a smaller number of participants but will help us in seeing if the UI is complete.
+
+## Fixes to Implement 
+
