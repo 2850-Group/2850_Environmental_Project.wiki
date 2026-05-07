@@ -1,4 +1,4 @@
-## Privacy and Ethics Statement
+### Privacy and Ethics Statement
 • I confirm all participant data is anonymous (session IDs use P1_xxxx format, not real names) 
 • I confirm all screenshots are cropped/blurred to remove PII (no names, emails, student IDs visible).
 • I confirm all participants gave informed consent.
