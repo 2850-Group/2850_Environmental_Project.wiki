@@ -112,4 +112,7 @@ Debrief:
 * The graphs were hard to find and if I did not know there were graphs I would not have been able to find them
 * Being able to switch through the sites was easy
 
+<img width="1526" height="240" alt="image" src="https://github.com/user-attachments/assets/fd80aaf4-d55f-48cd-bea3-e6a66f7f27ed" />
 
+
+## Reflection/Initial Thoughts
