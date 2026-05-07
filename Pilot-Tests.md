@@ -7,7 +7,7 @@
 
 ## Pilot Study – Planning & Consent Gathering 
 
-## Task 1 
+### Task 1 
 Scenario: You are a farmer that wishes to sign up for the app. Use the sign up page to create an account. 
 
 Action: Sign up
@@ -57,3 +57,13 @@ Success Criteria:
 * Graph for all 3 sites is displayed
 Target Time: 60 seconds 
 Linked to story: ‘Ben’ User Story 2
+
+
+Consent Script 
+Introduction: “Thank you for participating in our HCI evaluation. This will take about 15 minutes. We are testing our Environmental Dashboard, not you. There are no right or wrong answers.”
+Rights:
+•	 “Your participation is voluntary. You can stop at any time without giving a reason.”
+•	 “Your data will be anonymous. I’ll use a code (like P1) instead of your name.”
+•	 “I may take screenshots and notes. I’ll remove any identifying information.”
+•	 “Do you consent to participate?” [Wait for verbal yes]
+
