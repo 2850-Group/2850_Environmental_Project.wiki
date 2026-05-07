@@ -121,5 +121,35 @@ Debrief:
 
 The main issue that we can see is the fact that it is not clear and obvious as to how to view the graphs. Task 3 had a much shorter mean time than task 2 even though they both involve looking at the graphs. This will be to do with the fact that the users now know how to view the graphs and so this shows us that the app is easy to use, we just need to make the graphs more obvious. Apart from this, everything else was fine. We will now do a first run through of the WCAG checklist and then make all the changes to the UI we need to do. The second run of pilot tests will have a smaller number of participants but will help us in seeing if the UI is complete.
 
+
+## First WCAG run through
+
+Please see WCAG section
+
 ## Fixes to Implement 
 
+### Fix 1
+
+Finding: Hard to know how to find the graphs
+
+Source: Every pilot test
+
+Fix: We have added a button in to clearly demonstrate where to click on the widget
+
+### Fix 2
+
+Finding: Some of the text is too small
+
+Source: Participant 2
+
+Fix: We have increased the size of most of the text 
+
+### Fix 3
+
+Finding: Icons do now show 
+
+Source: Participant 3
+
+Fix: We have switched to a library that has icons that we can display 
+
+### Please look at 
