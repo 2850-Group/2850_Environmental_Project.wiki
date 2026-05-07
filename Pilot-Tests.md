@@ -67,3 +67,6 @@ Rights:
 * “I may take screenshots and notes. I’ll remove any identifying information.”
 * “Do you consent to participate?” [Wait for verbal yes]
 
+<img width="1528" height="285" alt="image" src="https://github.com/user-attachments/assets/c438233c-b666-4625-bb42-15863c18c1b2" />
+
+
