@@ -116,3 +116,5 @@ Debrief:
 
 
 ## Reflection/Initial Thoughts
+
+The main issue that we can see is the fact that it is not clear and obvious as to how to view the graphs. Task 3 had a much shorter mean time than task 2 even though they both involve looking at the graphs. This will be to do with the fact that the users now know how to view the graphs and so this shows us that the app is easy to use, we just need to make the graphs more obvious. Apart from this, everything else was fine. We will now do a first run through of the WCAG checklist and then make all the changes to the UI we need to do. The second run of pilot tests will have a smaller number of participants but will help us in seeing if the UI is complete.
