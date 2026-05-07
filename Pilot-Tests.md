@@ -185,4 +185,6 @@ Debrief:
 <img width="1529" height="284" alt="image" src="https://github.com/user-attachments/assets/4db43d7e-9ddc-49dc-a082-70e736701c1d" />
 
 
+## Comparison to Original Pilot 
 
+For the re-pilot, we fixed all of the issues that were mentioned in the previous pilot. We also completely changed the look of the dashboard to comply with the WCAG regulations. The fact that we only did 2 participants will impact the results a little bit, but we can clearly see that the app is easier to use after our fixes. We also added in the scan feature which works really well and is easy to use and understand. We saw a much faster completion of task 2 and task 3 which shows us that our fixes made the UI more easily usable. We also saw all of our tests be far under the target time which shows how quick it is to access the various parts of our app.
