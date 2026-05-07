@@ -160,21 +160,29 @@ _**Please look at Design & Planning page to see incremental UI design**_
 
 
 ### Participant 1
-* Time: 21.48, Confidence: 5
-* Time: 68.57, Confidence: 2
-* Time: 7.18, Confidence: 4
+* Time: 19.38, Confidence: 5
+* Time: 16.53, Confidence: 5
+* Time: 8.23, Confidence: 5
+* Time: 27.34, Confidence: 4
 
 Debrief:
-* Did not know that I could click on the widgets to see the graphs
-* Sign up page was very easy to use and select if I was farmer or Researcher
-* Once I knew how to access graphs they were very intuitive
+* Very intuitive to find everything 
+* The scan feature was very cool and easy to use
+* The colours of arrows stay red even if there is no change
 
 ### Participant 2
-* Time: 18.39, Confidence: 5
-* Time: 45.21, Confidence: 3
-* Time: 7.92, Confidence: 5
+* Time: 16.29, Confidence: 5
+* Time: 18.51, Confidence: 5
+* Time: 7.34, Confidence: 5
+* Time: 34.32, Confidence: 4
 
 Debrief:
-* I got lucky and clicked the widget but it was not obvious that was what I had to do
-* I really liked the colour scheme
-* Some of the text was quite small
+* The graphs were very easy to filter
+* The scan results were very simple to interpret 
+* I liked how large and easy to see everything is
+
+
+<img width="1529" height="284" alt="image" src="https://github.com/user-attachments/assets/4db43d7e-9ddc-49dc-a082-70e736701c1d" />
+
+
+
