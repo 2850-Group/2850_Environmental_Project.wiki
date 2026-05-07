@@ -33,7 +33,20 @@ Success Criteria:
 Target Time: 120 seconds 
 Linked to story: ‘Dr Charles’ User Story 1
 
-### Task 3 
+### Task 3
+Scenario: You are a coordinator who needs to compare the number of pests in each site all on one graph. (User is already logged in)
+
+Action: Comparison
+
+Success Criteria:
+* Participant navigates to the graph for pests
+* Participant selects all 3 sites
+* Graph for all 3 sites is displayed
+Target Time: 60 seconds 
+Linked to story: ‘Ben’ User Story 2
+
+### Task 4
+**Only Done On the Second Pilot**
 Scenario: You are a farmer that wishes to scan a crop they have found. (User is already logged in)
 
 Action: Scan
@@ -45,18 +58,6 @@ Success Criteria:
 Target Time: 60 seconds 
 Linked to story: ‘Emma’ User Story 1
 
- 
-### Task 4
-Scenario: You are a coordinator who needs to compare the number of pests in each site all on one graph. (User is already logged in)
-
-Action: Comparison
-
-Success Criteria:
-* Participant navigates to the graph for pests
-* Participant selects all 3 sites
-* Graph for all 3 sites is displayed
-Target Time: 60 seconds 
-Linked to story: ‘Ben’ User Story 2
 
 
 ## Consent Script 
