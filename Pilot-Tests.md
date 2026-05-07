@@ -17,7 +17,7 @@ Success Criteria:
 *  Participant enters name, username and password 
 *  Participant selects farmer 
 *  User account is created 
-Target Time: 120 seconds 
+Target Time: 60 seconds 
 Linked to story: ‘John’ User Story 2
  
 ### Task 2
@@ -30,7 +30,7 @@ Success Criteria:
 * Participant clicks on the graphs
 * Participant filters by the dates
 * Filtered graph is displayed
-Target Time: 120 seconds 
+Target Time: 60 seconds 
 Linked to story: ‘Dr Charles’ User Story 1
 
 ### Task 3
@@ -74,35 +74,42 @@ Rights:
 ## First Pilot
 
 ### Participant 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
+* Time: 21.48, Confidence: 5
+* Time: 68.57, Confidence: 2
+* Time: 7.18, Confidence: 4
 
 Debrief:
+* Did not know that I could click on the widgets to see the graphs
+* Sign up page was very easy to use and select if I was farmer or Researcher
+* Once I knew how to access graphs they were very intuitive
 
 ### Participant 2
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
+* Time: 18.39, Confidence: 5
+* Time: 45.21, Confidence: 3
+* Time: 7.92, Confidence: 5
 
 Debrief:
+* I got lucky and clicked the widget but it was not obvious that was what I had to do
+* I really liked the colour scheme
 
 ### Participant 3
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
+* Time: 20.32, Confidence: 5
+* Time: 130.21, Confidence: 1
+* Time: 8.91, Confidence: 3
 
 Debrief:
+* Took me ages to realise I could even view a graph
+* Once I found the graphs they looked really good 
+* The filtering was very cool
 
 ### Participant 4
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
-* Time: xxx, Confidence: 1
+* Time: 17.32, Confidence: 5
+* Time: 65.39, Confidence: 3
+* Time: 20.35, Confidence: 4
 
 Debrief:
+* Signing up was very intuitive with clear buttons
+* The graphs were hard to find and if I did not know there were graphs I would not have been able to find them
+* Being able to switch through the sites was easy
 
 
