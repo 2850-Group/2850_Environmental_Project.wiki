@@ -13,10 +13,10 @@ Scenario: You are a farmer that wishes to sign up for the app. Use the sign up p
 Action: Sign up
 
 Success Criteria:
-	*  Participant navigates to the sign up page 
-	*  Participant enters name, username and password 
-	*  Participant selects farmer 
-	*  User account is created 
+*  Participant navigates to the sign up page 
+*  Participant enters name, username and password 
+*  Participant selects farmer 
+*  User account is created 
 Target Time: 120 seconds 
 Linked to story: ‘John’ User Story 2
  
