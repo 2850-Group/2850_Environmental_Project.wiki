@@ -69,5 +69,38 @@ Rights:
 
 <img width="1528" height="285" alt="image" src="https://github.com/user-attachments/assets/c438233c-b666-4625-bb42-15863c18c1b2" />
 
-## Pilot Tests
+## First Pilot
+
+### Participant 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+
+Debrief:
+
+### Participant 2
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+
+Debrief:
+
+### Participant 3
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+
+Debrief:
+
+### Participant 4
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+* Time: xxx, Confidence: 1
+
+Debrief:
+
 
