@@ -6,3 +6,54 @@
 * I confirm this work is our own.
 
 ## Pilot Study – Planning & Consent Gathering 
+
+### Task 1 
+Scenario: You are a farmer that wishes to sign up for the app. Use the sign up page to create an account. 
+
+Action: Sign up
+
+Success Criteria:
+	*Participant navigates to the sign up page 
+	*Participant enters name, username and password 
+	*Participant selects farmer 
+	*User account is created 
+Target Time: 120 seconds 
+Linked to story: ‘John’ User Story 2
+ 
+## Task 2
+Scenario: You wish to filter temperature by region over the period between 2022-10-18 and 2022-10-25 at the Brassica site. (User is already logged in)
+
+Action: Filter
+
+Success Criteria:
+	*Participant selects the correct site
+	*Participant clicks on the graphs
+	*Participant filters by the dates
+	*Filtered graph is displayed
+Target Time: 120 seconds 
+Linked to story: ‘Dr Charles’ User Story 1
+
+## Task 3 
+Scenario: You are a farmer that wishes to scan a crop they have found. (User is already logged in)
+
+Action: Scan
+
+Success Criteria:
+	*Participant navigates to the scan section
+	*Participant clicks the button to scan
+	*Plant is scanned and a simple explanation is returned
+Target Time: 60 seconds 
+Linked to story: ‘Emma’ User Story 1
+
+ 
+## Task 4
+Scenario: You are a coordinator who needs to compare the number of pests in each site all on one graph. (User is already logged in)
+
+Action: Comparison
+
+Success Criteria:
+	*Participant navigates to the graph for pests
+	*Participant selects all 3 sites
+	*Graph for all 3 sites is displayed
+Target Time: 60 seconds 
+Linked to story: ‘Ben’ User Story 2
