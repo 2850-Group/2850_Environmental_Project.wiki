@@ -182,7 +182,7 @@
 ### What Could We Do Better:
 1. Once we have completed a task or section of code some of us are left not knowing what to do. Potentially we could create a list of tasks that can be picked up.
 
-**Author**: Isobel Martin
+**Author**: Liam
 
 ***
 
@@ -246,4 +246,4 @@
 ### What Could We Do Better:
 1. Some people now need more help on their different sections so work should start being delegated.
 
-**Author**: Ash
+**Author**: Sara
