@@ -156,3 +156,25 @@ _**Please look at Design & Planning page to see incremental UI design**_
 
 ## Second Pilot
 
+<img width="1531" height="204" alt="image" src="https://github.com/user-attachments/assets/3139e14a-36cd-4585-bbb5-1e35121961ef" />
+
+
+### Participant 1
+* Time: 21.48, Confidence: 5
+* Time: 68.57, Confidence: 2
+* Time: 7.18, Confidence: 4
+
+Debrief:
+* Did not know that I could click on the widgets to see the graphs
+* Sign up page was very easy to use and select if I was farmer or Researcher
+* Once I knew how to access graphs they were very intuitive
+
+### Participant 2
+* Time: 18.39, Confidence: 5
+* Time: 45.21, Confidence: 3
+* Time: 7.92, Confidence: 5
+
+Debrief:
+* I got lucky and clicked the widget but it was not obvious that was what I had to do
+* I really liked the colour scheme
+* Some of the text was quite small
