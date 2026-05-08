@@ -1,14 +1,14 @@
 # Initial Planning Documents
 ## From the COIL Workshops
 
-<img width="423" height="404" alt="image" src="https://github.com/user-attachments/assets/9e491154-55c4-4d4a-ab95-341b06bd5e2f" />
+<img width="423" height="404" alt="image" src="https://github.com/user-attachments/assets/9e491154-55c4-4d4a-ab95-341b06bd5e2f" />\n
 <img width="273" height="335" alt="image" src="https://github.com/user-attachments/assets/28f3633b-3c30-4b4a-8d7c-7e47b2af5eeb" />\n
 
 ### Solution Architecture
 <img width="647" height="252" alt="image" src="https://github.com/user-attachments/assets/54c88eb9-8376-48de-a4f7-0db8f2256eca" />\n
 
 ### Project Plan
-<img width="942" height="450" alt="image" src="https://github.com/user-attachments/assets/bcca90a0-2a23-4b6e-9265-93f019cd24f7" />
+<img width="942" height="450" alt="image" src="https://github.com/user-attachments/assets/bcca90a0-2a23-4b6e-9265-93f019cd24f7" />\n
 
 ## End of COIL Sessions Presentation
 <img width="1068" height="612" alt="image" src="https://github.com/user-attachments/assets/85c16fe4-32cd-4a84-bac6-ade0ad4ff7b8" />
