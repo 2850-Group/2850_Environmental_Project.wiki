@@ -8,6 +8,7 @@
 ## Dashboard.py
 - Claude was used for the positioning and layout of all of the Kivy widgets in our application, e.g. size_hint, height, spacing. 
 - Claude was used for all redraw, draw, build and binding of widgets in our application.
+- Gemini was used to help display the graphs
 
 ## Model.py
 - Claude was used to help us understand how to prepare the images for training the AI, including caching, shuffling and prefetching the data.
