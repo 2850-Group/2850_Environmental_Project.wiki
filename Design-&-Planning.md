@@ -8,7 +8,7 @@
 <img width="647" height="252" alt="image" src="https://github.com/user-attachments/assets/54c88eb9-8376-48de-a4f7-0db8f2256eca" />\n
 
 ### Project Plan
-<img width="942" height="450" alt="image" src="https://github.com/user-attachments/assets/bcca90a0-2a23-4b6e-9265-93f019cd24f7" />\n
+<img width="942" height="450" alt="image" src="https://github.com/user-attachments/assets/bcca90a0-2a23-4b6e-9265-93f019cd24f7" />
 
 ## End of COIL Sessions Presentation
 <img width="1068" height="612" alt="image" src="https://github.com/user-attachments/assets/85c16fe4-32cd-4a84-bac6-ade0ad4ff7b8" />
