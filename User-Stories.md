@@ -178,5 +178,6 @@ We have implemented the ability to scan a plant and find any diseases it might h
 - Given there is an outbreak at at farm, I can look at the map, to see exactly where the outbreak is
 - Given there is a outbreak, I can look at a map, to see nearby farms and alert them
 
+
 **Reflection:**
 We have not implemented a map to look at the location of the alerts which was mainly due to the data we were given and it not being applicable. Our dataset gave us sites but there was no indication of an actual location on a geographical map so this was not able to be implemented.
