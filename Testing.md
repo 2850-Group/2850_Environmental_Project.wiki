@@ -1,3 +1,6 @@
+Scanning Page Tests
+
+
 Tests for Scanning page
 
 # Test 1: When the camera is deactivated, the scanning page returns an error message.
