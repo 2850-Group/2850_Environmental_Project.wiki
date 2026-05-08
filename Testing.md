@@ -42,7 +42,7 @@ Result: Test passed
 #Test 4: When the camera is shown a picture of a diseased corn (maize) crop leaf, and the Capture button is pressed
 
 Input:
-<img width="514" height="110" alt="image" src="https://github.com/user-attachments/assets/5f85aec6-fc65-4558-a67f-26923d000faf" />
+<img width="192" height="262" alt="image" src="https://github.com/user-attachments/assets/41006069-f672-42de-b182-37aadc346eff" />
 
 Expected outcome:
 Label displayed below the camera stating "Crop (maize) - Northern leaf blight or Crop (maize) - Cercospora leaf spot Gray leaf spot
