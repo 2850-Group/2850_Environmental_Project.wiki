@@ -89,16 +89,20 @@ All documentation lives in the `/Documentation` folder of the repository.
 │   │   ├── pest_control.db
 │   │   └── pest_monitoring.csv
 │   ├── bridge.py
+│   ├── model.py
 │   └── test_bridge.py
 ├── Dashboard.py
+├── Dashboard_test.py
 ├── Documentation
 │   ├── Database Diagrams
 │   │   ├── query-list.md
 │   │   └── version-1.png
 │   ├── Meeting Minutes
-│   │   ├── 04-03-26.md
-│   │   ├── 18-02-26.md
+│   │   ├── 04-03-2026.md
+│   │   ├── 06-04-2026.md
+│   │   ├── 18-02-2026.md
 │   │   ├── 18-03-2026.md
+│   │   ├── 22-03-2026.md
 │   │   ├── 29-04-2026.md
 │   │   └── template.md
 │   ├── Sprint Goals
@@ -123,12 +127,27 @@ All documentation lives in the `/Documentation` folder of the repository.
 │   │   └── stakeholder-map.md
 │   ├── Subroutine Documentation
 │   │   └── Statistics.md
+│   ├── Testing
+│   │   └── tests-to-do.md
 │   ├── definition-of-done.md
 │   └── requirements.md
 ├── README.md
 ├── __init__.py
-└── scan.png
-
+├── captured_crops
+│   ├── crop_20260506_103536.png
+│   ├── crop_20260507_154640.png
+│   ├── crop_20260507_154905.png
+│   ├── crop_20260507_154952.png
+│   ├── crop_20260507_155036.png
+│   ├── crop_20260508_102934.png
+│   ├── crop_20260508_103149.png
+│   ├── crop_20260508_103434.png
+│   ├── crop_20260508_103835.png
+│   ├── crop_20260508_104633.png
+│   ├── crop_20260508_104650.png
+│   └── crop_20260508_104847.png
+├── class_names.txt
+└── crop_disease_model.keras
 ```
 
 ## Team
